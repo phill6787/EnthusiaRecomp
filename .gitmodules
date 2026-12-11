@@ -1,0 +1,4 @@
+[submodule "tools/PS2Recomp"]
+	path = tools/PS2Recomp
+	url = https://github.com/phill6787/PS2Recomp
+	branch = enthusia-recomp

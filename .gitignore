@@ -1,0 +1,56 @@
+# ===== Game assets (copyrighted — never upload) =====
+game/
+
+# ===== Third-party / reference projects =====
+test/
+tools/EnthusiaVolumeFS-master/
+tools/EnthusiaVolumeFS-master.zip
+tools/ps2recompExes/
+tools/analysis/EnthusiaPK.bt
+
+# ===== Toolchains =====
+tools/llvm-mingw/
+tools/bin/
+
+# ===== Build outputs =====
+build/
+output/
+config/output/
+logs/
+tools/PS2Recomp/out/
+bin/
+.intermediate/
+.vs/
+.vscode/
+__pycache__/
+*.pyc
+
+# ===== Binaries / generated =====
+*.exe
+*.dll
+*.lib
+*.a
+*.obj
+*.ilk
+*.exp
+*.pdb
+*.log
+*.tlog
+*.ipch
+*.csv
+*.bin
+*.dmp
+
+# ===== Extracted game data =====
+*.map
+*.vgs
+*.sel
+*.car
+*.tm2
+*.kbi
+*.enc
+manifest.csv
+
+# ===== Ghidra toolchain + project (local analysis, huge) =====
+tools/ghidra_11.3.2_PUBLIC/
+tools/ghidra_proj/
